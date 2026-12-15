@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Ravnograd</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikona-192.png">
+<link rel="apple-touch-icon" href="ikona-192.png">
+<meta name="apple-mobile-web-app-title" content="Ravnograd">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#2b1c55">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; overscroll-behavior: none; }
+  canvas { display: block; touch-action: none; image-rendering: pixelated; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; outline: none; }
+</style>
+</head>
+<body>
+<canvas id="igra" tabindex="0"></canvas>
+<script src="sifra.js"></script>
+<script src="engine.js"></script>
+<script src="art.js"></script>
+<script src="grad-art.js"></script>
+<script src="likovi-art.js"></script>
+<script src="svet.js"></script>
+<script src="likovi.js"></script>
+<script src="zadaci.js"></script>
+<script src="zadaci2.js"></script>
+<script src="borba.js"></script>
+<script src="kreator.js"></script>
+<script src="torba.js"></script>
+<script src="putovanje.js"></script>
+<script src="radnje.js"></script>
+<script src="posle.js"></script>
+<script src="muzika.js"></script>
+<script src="igra.js"></script>
+<script>
+  // aplikacija na telefonu: radi i bez interneta (samo kad je igra na sajtu, ne kad se otvori duplim klikom)
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
